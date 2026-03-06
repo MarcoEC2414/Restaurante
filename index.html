@@ -2,25 +2,42 @@
 <html lang="es">
 
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Restaurante — Día 1</title>
+    <link rel="stylesheet" href="stilos.css">
 </head>
 
 <body>
 
-    <h1>Menú del Restaurante</h1>
+    <h1>Gestor de Menú de Restaurante</h1>
 
     <button id="btnMostrar">Mostrar menú</button>
     <button id="btnAgregar">Agregar plato demo</button>
 
+    <br><br>
+
+    <select id="accion">
+        <option value="contar">Contar platos</option>
+        <option value="buscar">Buscar plato</option>
+        <option value="filtrar">Filtrar por stock</option>
+        <option value="resumen">Resumen del menú</option>
+    </select>
+
+    <button id="btnAccion">Ejecutar</button>
+
+    <br><br>
+
+    <button id="btnEliminar">Eliminar plato</button>
+
     <div id="output"></div>
 
-    <script src="./app.js"></script>
+    <hr>
 
-    <h1>-------------------------------------------------------------</h1>
-    <h2>Esta es mi imagen: </h2>
+    <h2>Esta es mi imagen:</h2>
     <img src="1.png" alt="Imagen del restaurante" width="300">
+
+    <script src="app.js"></script>
 
 </body>
 
